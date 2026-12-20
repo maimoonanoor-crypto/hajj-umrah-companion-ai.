@@ -2,10 +2,14 @@
 import streamlit as st
 import re
 import os
-from dotenv import load_dotenv
 from supabase import create_client
+try:
+    from dotenv import load_dotenv
+    load_dotenv()
+except ImportError:
+    pass
 
-load_dotenv()
+
 
 # =====================================
 # PAGE CONFIGURATION
